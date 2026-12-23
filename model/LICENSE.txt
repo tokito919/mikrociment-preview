@@ -1,0 +1,8 @@
+rooms.onnx: SegNeXt-B (MSCAN-B), ADE20K, weights published by OpenMMLab (mmsegmentation).
+Licensed under the Apache License, Version 2.0. https://www.apache.org/licenses/LICENSE-2.0
+Source: https://github.com/open-mmlab/mmsegmentation/tree/main/configs/segnext
+Changes: exported to ONNX, output classes merged into 6 groups, weights stored as 8-bit.
+
+objects-encoder.onnx, objects-decoder.onnx: SlimSAM-77-uniform (ONNX, 8-bit), from Xenova/slimsam-77-uniform.
+Licensed under the Apache License, Version 2.0.
+Source: https://github.com/czg1225/SlimSAM, https://huggingface.co/Xenova/slimsam-77-uniform

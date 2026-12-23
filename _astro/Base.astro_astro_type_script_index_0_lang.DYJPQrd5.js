@@ -1,0 +1,1 @@
+import{r as e}from"./track.DERiN-ae.js";e();var t=document.querySelector(`[data-drop]`);document.addEventListener(`click`,e=>{t?.open&&!t.contains(e.target)&&(t.open=!1)}),document.addEventListener(`keydown`,e=>{e.key===`Escape`&&t?.open&&(t.open=!1,t.querySelector(`summary`).focus())});

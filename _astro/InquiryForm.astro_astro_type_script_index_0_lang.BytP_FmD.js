@@ -1,0 +1,1 @@
+import{t as e}from"./inquiry.BLdG64bv.js";e(),document.querySelectorAll(`.file input`).forEach(e=>{let t=e.parentElement.querySelector(`[data-pick]`),n=t.textContent,r=()=>{let r=e.files?.length??0;t.textContent=r?r===1?e.files[0].name:`${r} файла, сменете ги`:n};e.addEventListener(`change`,r),e.form?.addEventListener(`reset`,()=>setTimeout(r))});
